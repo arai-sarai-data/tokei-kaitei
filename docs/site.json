@@ -13,7 +13,10 @@
  ],
  "langs": [
   "ja",
-  "en"
+  "en",
+  "zh",
+  "ko",
+  "es"
  ],
  "search": {
   "placeholder": "統計名で検索",
@@ -27,5 +30,14 @@
    "保存し始める前の改訂は、インターネットアーカイブに残っている範囲でしか分かりません。"
   ]
  },
- "contact": "arai-sarai-data@proton.me"
+ "contact": "arai-sarai-data@proton.me",
+ "title_zh": "统计数据的悄然改写",
+ "tagline_zh": "已经公布的官方统计数字，事后被改写了多少？定期保存公布文件并记录差异。",
+ "short_zh": "统计数据的悄然改写",
+ "title_ko": "통계의 조용한 수정",
+ "tagline_ko": "이미 발표된 정부 통계 숫자는 나중에 얼마나 바뀌는가. 공표 파일을 정기 저장해 차이를 기록합니다.",
+ "short_ko": "통계의 조용한 수정",
+ "title_es": "Revisiones silenciosas de estadísticas oficiales",
+ "tagline_es": "¿Cuánto cambian las estadísticas oficiales tras publicarse? Guardamos los archivos y registramos cada revisión.",
+ "short_es": "Revisiones silenciosas de estadísticas oficiales"
 }
