@@ -1,0 +1,31 @@
+{
+ "repo": "arai-sarai-data/tokei-kaitei",
+ "title": "統計の静かな書き換え",
+ "title_en": "Silent Revisions in Official Statistics",
+ "short": "統計の静かな書き換え",
+ "short_en": "Silent Revisions in Official Statistics",
+ "tagline": "一度発表された国の統計の数字は、あとからどれだけ書き換えられているのか。公表ファイルを定期的に保存して、差分を記録します。",
+ "tagline_en": "How much do official statistics change after first release? We snapshot the published files and record every revision.",
+ "color": "#495057",
+ "hashtags": [
+  "統計",
+  "データの透明性"
+ ],
+ "langs": [
+  "ja",
+  "en"
+ ],
+ "search": {
+  "placeholder": "統計名で検索",
+  "placeholder_en": "Search"
+ },
+ "about": {
+  "what": "GDP・物価・雇用など主要な公式統計の公表ファイルを定期的に保存し、過去の時点の数字が変わったかを比べます。インターネットアーカイブに残る過去の版もさかのぼって使います。",
+  "method": "改訂幅＝新しい版の値 ÷ 前の版の値 − 1（同じ系列・同じ時点）。改訂の向き（上方・下方）の偏りも集計します。",
+  "notes": [
+   "統計の改訂は、新しい基礎データの反映などによる正規の手続きであることがほとんどです。",
+   "保存し始める前の改訂は、インターネットアーカイブに残っている範囲でしか分かりません。"
+  ]
+ },
+ "contact": "arai-sarai-data@proton.me"
+}
